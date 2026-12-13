@@ -1,0 +1,57 @@
+Customer Churn Prediction - Very High Risk API Test Case
+
+Purpose
+Verify that the prediction API returns a very-high-risk churn result for this
+customer profile using the current saved model.
+
+Request
+Method: POST
+Endpoint: /predict
+Content-Type: application/json
+
+Request body:
+{
+  "gender": "Male",
+  "SeniorCitizen": 1,
+  "Partner": "No",
+  "Dependents": "No",
+  "tenure": 1,
+  "PhoneService": "Yes",
+  "MultipleLines": "Yes",
+  "InternetService": "Fiber optic",
+  "OnlineSecurity": "No",
+  "OnlineBackup": "No",
+  "DeviceProtection": "No",
+  "TechSupport": "No",
+  "StreamingTV": "Yes",
+  "StreamingMovies": "Yes",
+  "Contract": "Month-to-month",
+  "PaperlessBilling": "Yes",
+  "PaymentMethod": "Electronic check",
+  "MonthlyCharges": 93.55,
+  "TotalCharges": 93.55
+}
+
+Expected response from the current model:
+HTTP status: 200
+
+{
+  "status": "success",
+  "prediction": {
+    "churn_probability": 0.8022,
+    "churn_prediction": 1,
+    "churn_label": "Yes",
+    "risk_category": "Very High Risk"
+  }
+}
+
+Why this is very high risk
+The probability is 80.22%. The API's 0.50 classification threshold returns
+churn_prediction 1 / churn_label Yes. A probability of 0.80 or higher maps to
+Very High Risk.
+
+Note
+Expected values were verified against the current saved model through the
+local Flask API. This profile was found in the processed dataset; its customer
+identifier and actual outcome are omitted. Results can change if the model
+artifact or configuration is updated.

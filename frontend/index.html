@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F5F7FA">
-  <meta name="description" content="Explore a customer churn prediction project, its methodology, and an interactive prediction dashboard.">
-  <title>Customer Churn Prediction | Project Showcase</title>
+  <meta name="description" content="Customer churn prediction API that converts account and service data into a probability, churn label, and risk category for retention workflows.">
+  <title>Customer Churn Prediction API | Retention Signals</title>
   <link rel="stylesheet" href="static/css/style.css">
   <script src="static/js/config.js" defer></script>
   <script src="static/js/app.js" defer></script>
@@ -20,21 +20,21 @@
         <a href="methodology.html">Methodology</a>
         <a href="team.html">Team</a>
       </nav>
-      <a class="button button-small button-dark nav-cta" href="#dashboard">Open dashboard <span aria-hidden="true">↗</span></a>
+      <a class="button button-small button-dark nav-cta" href="#dashboard">Open prediction service <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero container">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> MACHINE LEARNING · CUSTOMER RETENTION</p>
-        <h1>See churn risk<br><span>with more clarity.</span></h1>
-        <p class="hero-lede">A practical customer churn prediction project that turns service and account details into a probability estimate teams can use to guide retention conversations.</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> CUSTOMER RETENTION API · CHURN PREDICTION</p>
+        <h1>Turn customer data<br><span>into retention signals.</span></h1>
+        <p class="hero-lede">Send a customer’s service and account profile to a prediction endpoint and receive a churn probability, clear label, and risk category to help teams prioritize retention reviews.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#dashboard">Explore the dashboard <span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="methodology.html">View methodology</a>
+          <a class="button button-dark" href="#dashboard">Try the prediction service <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="methodology.html">API integration details</a>
         </div>
-        <div class="hero-facts" aria-label="Project facts">
+        <div class="hero-facts" aria-label="Service facts">
           <span><strong>19</strong> customer features</span><i></i>
           <span><strong>RF</strong> calibrated model</span><i></i>
           <span><strong>API</strong> Flask endpoint</span>
@@ -43,51 +43,51 @@
       <div class="hero-art" aria-label="Illustration of a churn probability dashboard">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
         <div class="hero-card">
-          <div class="hero-card-top"><span class="mini-icon">↗</span><span>MODEL OUTPUT</span><span class="live-pill">JSON</span></div>
-          <p class="muted-label">Prediction response</p>
+          <div class="hero-card-top"><span class="mini-icon">↗</span><span>API RESPONSE</span><span class="live-pill">JSON</span></div>
+          <p class="muted-label">Example response fields</p>
           <div class="output-list"><div><code>churn_probability</code><span>Model output</span></div><div><code>churn_label</code><span>Yes / No</span></div><div><code>risk_category</code><span>Five bands</span></div></div>
           <div class="hero-card-rule"></div>
           <div class="hero-card-bottom"><span>Customer profile</span><span class="tag-neutral">19 inputs</span></div>
-          <p class="demo-note">Illustration only · live results appear in the dashboard</p>
+          <p class="demo-note">Response format · submit a profile to request a live result</p>
         </div>
-        <div class="floating-note"><span class="check-mark">✓</span><span><strong>Probability, label, risk</strong><small>One prediction response</small></span></div>
+        <div class="floating-note"><span class="check-mark">✓</span><span><strong>Probability, label, risk</strong><small>Structured API response</small></span></div>
         <span class="art-caption">A prediction is a signal to investigate, not a certainty.</span>
       </div>
     </section>
 
     <section class="section intro-band">
       <div class="container intro-grid">
-        <div><p class="eyebrow">THE PROJECT</p><h2>Make retention more<br>proactive.</h2></div>
-        <div class="intro-copy"><p>Customer churn can quietly erode recurring revenue and weaken long-term relationships. This project explores how a machine learning model can estimate churn likelihood from a customer's tenure, service mix, contract, and billing profile.</p><p>The output gives teams a consistent starting point for review. It does not explain why a person will leave or replace customer research.</p></div>
+        <div><p class="eyebrow">BUSINESS VALUE</p><h2>Prioritize retention<br>with a consistent signal.</h2></div>
+        <div class="intro-copy"><p>Retention teams can use a consistent churn estimate to focus attention on customer profiles that may need review. The service scores tenure, subscribed services, contract, and billing details through a single API request.</p><p>Integrate the response into an existing workflow to support earlier review and more informed outreach planning. The score is a decision-support signal; teams should combine it with customer context.</p></div>
       </div>
     </section>
 
     <section class="section container">
-      <div class="section-head"><div><p class="eyebrow">WHAT IT DOES</p><h2>A clear path from profile to signal.</h2></div><p class="section-sub">A compact workflow, built around the project’s existing model and prediction API.</p></div>
+      <div class="section-head"><div><p class="eyebrow">SERVICE CAPABILITIES</p><h2>One endpoint, ready-to-use churn signals.</h2></div><p class="section-sub">The prediction service validates customer fields, scores each profile, and returns a structured response for business workflows.</p></div>
       <div class="capability-grid">
-        <article class="capability"><span class="number-stamp">01</span><h3>Capture the profile</h3><p>Enter the 19 customer features accepted by the model, including service selections, tenure, and charges.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
-        <article class="capability"><span class="number-stamp">02</span><h3>Estimate likelihood</h3><p>The calibrated Random Forest returns a churn probability and a binary prediction at the configured 0.50 threshold.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
-        <article class="capability"><span class="number-stamp">03</span><h3>Review the signal</h3><p>Read the probability alongside its churn label and one of five probability-based risk categories.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+        <article class="capability"><span class="number-stamp">01</span><h3>Submit customer data</h3><p>Send the 19 supported account, service, and billing fields as JSON to the prediction endpoint.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+        <article class="capability"><span class="number-stamp">02</span><h3>Validate and score</h3><p>The API checks required fields and accepted values, then scores the profile with the calibrated Random Forest model.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
+        <article class="capability"><span class="number-stamp">03</span><h3>Receive a usable signal</h3><p>Get a probability, Yes/No churn label, and one of five risk categories in a structured response.</p><span class="card-arrow" aria-hidden="true">↗</span></article>
       </div>
     </section>
 
     <section class="section model-band">
       <div class="container model-grid">
-        <div><p class="eyebrow">MODEL SNAPSHOT</p><h2>Built around the<br>full customer picture.</h2><p class="body-copy">The deployed artifact is a sigmoid-calibrated Random Forest. Its API validates the complete feature set, orders the inputs for inference, and returns a probability, class label, and risk band.</p><a class="text-link" href="methodology.html">Explore the workflow <span aria-hidden="true">→</span></a></div>
+        <div><p class="eyebrow">PREDICTION ENGINE</p><h2>Consistent scoring<br>for every request.</h2><p class="body-copy">The service uses a sigmoid-calibrated Random Forest. The endpoint validates the feature set, arranges fields in the model’s expected order, and returns a probability, class label, and risk band for downstream review.</p><a class="text-link" href="methodology.html">View API and model details <span aria-hidden="true">→</span></a></div>
         <div class="model-panel"><div class="panel-heading"><span>Verified configuration</span><span class="panel-icon">⌘</span></div><dl><div><dt>Estimator</dt><dd>Random Forest</dd></div><div><dt>Probability calibration</dt><dd>Sigmoid</dd></div><div><dt>Positive class</dt><dd>Yes</dd></div><div><dt>Classification threshold</dt><dd>0.50</dd></div><div><dt>Risk bands</dt><dd>5 probability ranges</dd></div></dl><p class="panel-foot">Configuration read from the saved model setup and API code.</p></div>
       </div>
     </section>
 
     <section class="section container how-section">
-      <div class="section-head"><div><p class="eyebrow">HOW A PREDICTION WORKS</p><h2>Four steps. One consistent response.</h2></div><p class="section-sub">The interface sends the same feature names and types expected by the Flask endpoint.</p></div>
-      <ol class="steps"><li><span>01</span><div><h3>Complete the form</h3><p>Browser validation checks required selections and numeric ranges.</p></div></li><li><span>02</span><div><h3>Submit customer data</h3><p>The page sends a JSON POST request to <code>/predict</code>.</p></div></li><li><span>03</span><div><h3>Validate and score</h3><p>Flask checks categories and numbers, then asks the saved model for a churn probability.</p></div></li><li><span>04</span><div><h3>Review the result</h3><p>The page displays the API’s probability, churn label, and risk category.</p></div></li></ol>
+      <div class="section-head"><div><p class="eyebrow">REQUEST LIFECYCLE</p><h2>From JSON request to business signal.</h2></div><p class="section-sub">The browser demonstrates the same request and response flow available to an API client.</p></div>
+      <ol class="steps"><li><span>01</span><div><h3>Submit customer profile</h3><p>The client checks required selections and numeric ranges before sending the request.</p></div></li><li><span>02</span><div><h3>Submit customer data</h3><p>The client sends a JSON POST request to <code>/predict</code>.</p></div></li><li><span>03</span><div><h3>Validate and score</h3><p>Flask checks categories and numbers, then asks the saved model for a churn probability.</p></div></li><li><span>04</span><div><h3>Review the result</h3><p>The page displays the API’s probability, churn label, and risk category.</p></div></li></ol>
     </section>
 
     <section class="section dashboard-section" id="dashboard">
       <div class="container">
-        <div class="section-head dashboard-head"><div><p class="eyebrow">INTERACTIVE DASHBOARD</p><h2>Try a customer profile.</h2></div><p class="section-sub">Submit real inputs to the configured Flask API. No sample result is shown as a prediction.</p></div>
+      <div class="section-head dashboard-head"><div><p class="eyebrow">PREDICTION SERVICE</p><h2>Request a churn assessment.</h2></div><p class="section-sub">Enter a customer profile to send a JSON request to the configured API and inspect its response.</p></div>
         <form id="prediction-form" class="prediction-form">
-          <div class="form-group"><div class="form-group-heading"><span>01</span><div><h3>Customer details</h3><p>Household profile and account tenure</p></div></div><div class="form-grid">
+          <div class="form-group"><div class="form-group-heading"><span>01</span><div><h3>Customer profile</h3><p>Household profile and account tenure</p></div></div><div class="form-grid">
             <div class="form-field"><label for="gender">Gender</label><select id="gender" name="gender" required><option value="Male">Male</option><option value="Female">Female</option></select></div>
             <div class="form-field"><label for="SeniorCitizen">Senior citizen</label><select id="SeniorCitizen" name="SeniorCitizen" required><option value="0">No</option><option value="1">Yes</option></select></div>
             <div class="form-field"><label for="Partner">Has partner</label><select id="Partner" name="Partner" required><option value="Yes">Yes</option><option value="No">No</option></select></div>
@@ -112,13 +112,13 @@
             <div class="form-field"><label for="StreamingTV">Streaming TV</label><select id="StreamingTV" name="StreamingTV" required><option value="Yes">Yes</option><option value="No">No</option><option value="No internet service">No internet service</option></select></div>
             <div class="form-field"><label for="StreamingMovies">Streaming movies</label><select id="StreamingMovies" name="StreamingMovies" required><option value="Yes">Yes</option><option value="No">No</option><option value="No internet service">No internet service</option></select></div>
           </div></div>
-          <div class="form-submit"><p>All 19 model features are required. Results are returned by the configured prediction API.</p><button class="button button-dark" type="submit" id="predict-button">Generate prediction <span aria-hidden="true">→</span></button></div>
+          <div class="form-submit"><p>All 19 supported fields are required. The API returns a probability, churn label, and risk category.</p><button class="button button-dark" type="submit" id="predict-button">Send prediction request <span aria-hidden="true">→</span></button></div>
         </form>
         <div id="prediction-result" class="prediction-result" aria-live="polite" aria-atomic="true"></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>churn<span class="brand-light">lab</span></span></a><p>Customer Churn Prediction · Project Showcase</p><nav aria-label="Footer navigation"><a href="index.html">Overview</a><a href="methodology.html">Methodology</a><a href="team.html">Team</a></nav><span class="footer-tech">Python · Flask · scikit-learn</span></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>churn<span class="brand-light">lab</span></span></a><p>Customer Churn Prediction API · Retention decision support</p><nav aria-label="Footer navigation"><a href="index.html">Service</a><a href="methodology.html">API details</a><a href="team.html">Team</a></nav><span class="footer-tech">Python · Flask · scikit-learn</span></div></footer>
 </body>
 </html>
